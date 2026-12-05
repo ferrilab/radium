@@ -81,7 +81,7 @@ fn main() -> Result<(), Box<dyn Error>> {
     // Add new architecture sections here with their atomic availability.
     #[allow(clippy::match_single_binding, clippy::single_match)]
     match tgt_arch {
-        "armv5te" | "mips" | "mipsel" | "powerpc" | "riscv32imac" | "thumbv7em" | "thumbv7m"
+        "armv5te" | "mips" | "mipsel" | "powerpc" | "riscv32imac" | "riscv32ima" | "thumbv7em" | "thumbv7m"
         | "thumbv8m.base" | "thumbv8m.main" | "armebv7r" | "armv7r" => atomics.has_64 = false,
         // These ARMv7 targets have 32-bit pointers and 64-bit atomics.
         "armv7" | "armv7a" | "armv7s" => atomics.has_64 = true,
